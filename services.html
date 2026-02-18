@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Danta's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/b90528cce3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="index.html" id="navbar__logo">
+                <i class="fas fa-folder"></i>Danta's Portfolio
+            </a>
+            <div class="navbar__toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar__menu">
+                <li class="navbar__item">
+                    <a href="index.html" class="navbar__links">Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="tech.html" class="navbar__links">Tech Stack</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="services.html" class="navbar__links">Services/Pricing</a>
+                </li>
+                <li class="navbar__btn">
+                    <a href="portfolio.html" class="button">Portfolio</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="main">
+        <div class="main__container">
+            <div class="main__content">
+                <h1 class="main__heading">Get a Free Quote</h1>
+                <p class="main__paragraph">Tell me about your project and I'll get back to you within 24 hours</p>
+            </div>
+        </div>
+        <div class="quote-card">
+            <form id="quoteForm" action="/send-quote" method="post">
+                <h2 class="quote-title">Project Details</h2>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="Name" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="Email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="Phone" placeholder="(555) 123-4567">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="budget">Budget Range</label>
+                        <select id="budget" name="Budget">
+                            <option value="">Select budget range</option>
+                            <option value="$500 - $1000">$500 - $1000</option>
+                            <option value="$1000 - $2500">$1000 - $2500</option>
+                            <option value="$5000+">$5000+</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="projectType">Project Type *</label>
+                    <select id="projectType" name="Project_Type" required>
+                        <option value="">Select project type</option>
+                        <option value="Website Design">Website Design</option>
+                        <option value="Website Development">Website Development</option>
+                        <option value="E-commerce">E-commerce</option>
+                        <option value="Mobile App">Mobile App</option>
+                        <option value="Maintenance">Maintenance / Updates</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Project Description *</label>
+                    <textarea id="message" name="Project_Description" rows="6" 
+                        placeholder="Tell me about your project, goals, timeline, and any specific requirements..." 
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="timeline">Timeline</label>
+                    <select id="timeline" name="Timeline">
+                        <option value="">Select timeline</option>
+                        <option value="ASAP">ASAP</option>
+                        <option value="1-2 weeks">1-2 weeks</option>
+                        <option value="1 month">1 month</option>
+                        <option value="2-3 months">2-3 months</option>
+                        <option value="Flexible">Flexible / Not sure</option>
+                    </select>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="newsletter" name="Newsletter" value="yes">
+                    <label for="newsletter">Send me updates about web development tips and tricks</label>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Send Request
+                </button>
+                
+                <p class="form-note">
+                    <i class="fas fa-lock"></i> Your information will be sent directly to dante670025@gmail.com and will never be shared
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

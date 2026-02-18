@@ -1,0 +1,12 @@
+node_modules/
+.env
+server/.env
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+
+# Keep git commands out of .gitignore; run these in your shell when needed
+quotes.log
